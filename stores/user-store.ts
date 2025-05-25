@@ -9,7 +9,7 @@ const mockUser: User = {
   id: "1",
   name: "John",
   lastName: "Doe",
-  type: "admin",
+  type: "candidate",
   email: "john.doe@example.com",
   createdAt: "2023-01-01T00:00:00.000Z",
   experience: "5 years",
